@@ -6,5 +6,6 @@
   "SaleFeeVault": "0xE6f20718271f877b28040A42e1c43C32ec5383f8",
   "Auction": "0xd705800C879500480F20976A47721cdc414188EC",
   "feeBps": 100,
-  "creatorShareBps": 5000
+  "creatorShareBps": 5000,
+  "token": "0xe8507e22B2bb2B641a1CAee0071b41417Bcc092b"
 }

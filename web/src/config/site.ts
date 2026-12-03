@@ -14,7 +14,7 @@ export const SITE = {
     auction: "0xd705800C879500480F20976A47721cdc414188EC" as `0x${string}` | "",
     feeVault: "0xE6f20718271f877b28040A42e1c43C32ec5383f8" as `0x${string}` | "",
     /** The $DUTCH token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0xe8507e22B2bb2B641a1CAee0071b41417Bcc092b" as `0x${string}` | "",
   },
   /** Block Auction was deployed at. */
   deployBlock: 16411242,
