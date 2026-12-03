@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    auction: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    auction: "0xd705800C879500480F20976A47721cdc414188EC" as `0x${string}` | "",
+    feeVault: "0xE6f20718271f877b28040A42e1c43C32ec5383f8" as `0x${string}` | "",
     /** The $DUTCH token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Auction was deployed at. */
-  deployBlock: 0,
+  deployBlock: 16411242,
 
   /** Montra's Uniswap v4 pools: used only to show each coin's market price next to auction prices. */
   montra: {
